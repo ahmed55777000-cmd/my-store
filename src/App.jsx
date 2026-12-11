@@ -24,12 +24,13 @@ const App = () => {
   useEffect(() => {
     const fetchData = async () => {
       try {
-        const res = await fetch("https://fakestoreapi.com/products");
+        const res = await fetch("https://dummyjson.com/products?limit=30");
         if (!res.ok) {
           throw new Error("لا يوجد بيانات لعرضها");
         }
         const data = await res.json();
-        setProducts(data);
+        setProducts(data.products.map((p)=>({
+          ...p,image: p.thumbnail})));
       } catch (err) {
         setError(err.message);
       } finally {

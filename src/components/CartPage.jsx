@@ -49,7 +49,7 @@ const CartPage = ({
           {cart.map((item) => (
             <div
               key={item.id}
-              className="flex items-center justify-between bg-white dark:bg-gray-800 p-4 rounded-lg shadow-sm border border-gray-200 dark:border-gray-700 transition-colors duration-300"
+              className="flex flex-wrap items-center justify-between gap-3 bg-white dark:bg-gray-800 p-4 rounded-lg shadow-sm border border-gray-200 dark:border-gray-700 transition-colors duration-300"
             >
               <div className="flex items-center space-x-4 space-x-reverse">
                 <img

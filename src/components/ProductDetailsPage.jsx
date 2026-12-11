@@ -41,7 +41,7 @@ const ProductDetailsPage = ({ onAddToCart, products }) => {
         {/* تفاصيل المنتج */}
         <div className="md:w-1/2 flex flex-col justify-between mt-6 md:mt-0">
           <div>
-            <h1 className="text-3xl font-bold text-gray-800 mb-3">{product.title}</h1>
+            <h1 className="text-3xl font-bold text-gray-800 dark:text-gray-100 mb-3">{product.title}</h1>
             <p className="text-2xl font-bold text-green-600 mb-4">{product.price} جنيه</p>
             <p className="text-gray-600 leading-relaxed mb-6">
               {product.description || "هذا المنتج عالي الجودة ومناسب لاحتياجاتك اليومية، مصمم بأفضل المعايير لتوفير أقصى درجات الراحة والكفاءة."}
